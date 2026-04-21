@@ -1,0 +1,27 @@
+# Generated artifacts (large; >100 MB)
+exported_onnx/
+
+# Competition data (license-restricted; must not be redistributed)
+# Match both real directories and symlinks pointing to the data.
+dataset
+dataset/
+
+# Per-run scratch
+ids.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
